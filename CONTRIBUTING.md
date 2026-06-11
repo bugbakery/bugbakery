@@ -71,7 +71,7 @@ We will try to review your pull request as quick as possible.
 To make sure we can merge it quickly, you can do a few things to help us:
 
 1. Please make sure that the PR description includes all information we need to review this pull request (for example the issue this fixes, how it works).
-2. Make sure that [our linters](https://pre-commit.com/) pass (for example by running `pre-commit` and/or `pre-commit run --all-files`)
+2. Make sure that our linters and other pre commit checks pass (as described in the projects' development setup documentation)
 3. Make sure that branch can be merged into the main branch
 
 ### Write code for new features 🚀
